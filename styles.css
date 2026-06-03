@@ -1,0 +1,95 @@
+/* 1. إعدادات عامة مريحة للعين والخطوط */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #0f172a; /* خلفية داكنة مادية */
+    color: #e2e8f0; /* لون نص أبيض هادئ */
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    direction: ltr; /* الوضع الافتراضي للصفحة */
+}
+
+/* 2. إخفاء عناصر الفواصل القديمة لترتيب المظهر */
+br, hr {
+    display: none;
+}
+
+/* 3. تنسيق العناوين والنصوص التوضيحية */
+h2 {
+    font-family: Arial, sans-serif;
+    color: #38bdf8; /* لون أزرق سماوي */
+    text-align: right;
+    margin: 30px 0 15px 0;
+    font-size: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* لتعديل اتجاه النصوص العربية في قسم الفاتورة تلقائياً */
+h2, h2 ~ label, h2 ~ input {
+    direction: rtl;
+    text-align: right;
+}
+
+/* 4. تنسيق حقول الإدخال */
+input {
+    width: 100%;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    background-color: #1e293b;
+    color: #ffffff;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+/* 5. تنسيق الأزرار الاحترافي */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 12px;
+    background-color: #2563eb; /* لون أزرق مميز */
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* 6. تنسيق صناديق رسائل النتائج */
+div[id^="msg"], #result {
+    margin-top: 5px;
+    margin-bottom: 25px;
+    padding: 10px 14px;
+    background-color: #022c22; /* خلفية خضراء داكنة هادئة */
+    border-left: 4px solid #10b981; /* خط جانبي أخضر مشرق */
+    border-radius: 4px;
+    color: #34d399;
+    font-size: 14px;
+    min-height: 1.2em;
+}
+
+/* إخفاء صندوق النتيجة تلقائياً إذا كان فارغاً حتى لا يترك فراغاً مشوهاً */
+div[id^="msg"]:empty, #result:empty {
+    display: none;
+}
